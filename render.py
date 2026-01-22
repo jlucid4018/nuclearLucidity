@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
+
+# EXPERIMENTAL: text-geology branch
+
 """
-render_v7_expressive.py
+render.py
 
 Batch/offline audio-reactive visualizer:
 - Audio = primary timebase and motion driver
